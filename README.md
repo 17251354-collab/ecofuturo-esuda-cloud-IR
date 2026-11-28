@@ -206,7 +206,7 @@ O front-end (site) está hospedado no Netlify, uma das plataformas mais modernas
 
 ### 🗄️ Supabase (BaaS - Banco de Dados)
 
-O **Supabase** atua como nosso *Backend as a Service*. Ele fornece toda a infraestrutura de banco de dados PostgreSQL na nuvem, além do sistema de autenticação. Ele conta com backups automáticos e garante que os dados dos usuários, atividades e vouchers estejam sempre seguros e disponíveis.
+O **Supabase** atua como nosso Backend as a Service. Ele fornece toda a infraestrutura de banco de dados PostgreSQL na nuvem, além do sistema de autenticação. Ele armazena todos os dados da aplicação, como usuários, parceiros, atividades, vouchers, resgates e notificações.
 
 ### 🚀 Render (PaaS - Hospedagem do Back-end)
 
