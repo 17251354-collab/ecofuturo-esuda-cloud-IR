@@ -20,7 +20,7 @@ O back-end foi desenvolvido em Python 3.12 com o framework FastAPI, representand
 - **Segurança:** Autenticação via JWT e criptografia de senhas com Bcrypt.
 - **Documentação:** Swagger UI (OpenAPI) gerado automaticamente.
 - **Validação:** Pydantic.
-- **Requisitos:** 72 requisitos implementados (36 RF, 14 RN, 22 RNF).
+- **Requisitos:** 36 RF, 14 RN implementadas e 22 RNF.
 
 **🔹 Front-end (JavaScript)**
 
