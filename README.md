@@ -14,7 +14,7 @@ O projeto foi evoluído para uma arquitetura Client-Server, dividida em duas cam
 
 **🔹 Back-end (Python/FastAPI)**
 
-O back-end foi desenvolvido em Python 3.12 com o framework FastAPI, representando um motor de regras de negócio robusto. Ele está 100% funcional e totalmente integrado ao banco de dados Supabase. Atualmente, ele opera de forma independente do site, mas está pronto para ser consumido por qualquer aplicação cliente.
+O back-end foi desenvolvido em Python 3.12 com o framework FastAPI, representando um motor de regras de negócio robusto. Ele está funcional e integrado ao banco de dados Supabase. Atualmente, ele opera de forma independente do site, mas está pronto para ser consumido por qualquer aplicação cliente.
 
 - **Banco de Dados:** Supabase (PostgreSQL).
 - **Segurança:** Autenticação via JWT e criptografia de senhas com Bcrypt.
