@@ -210,7 +210,7 @@ O **Supabase** atua como nosso Backend as a Service. Ele fornece toda a infraest
 
 ### 🚀 Render (PaaS - Hospedagem do Back-end)
 
-O back-end (API em Python/FastAPI) está oficialmente hospedado e rodando no Render. A plataforma garante a execução contínua das regras de negócio e a segurança da aplicação, trazendo os seguintes benefícios:
+O back-end (API em Python/FastAPI) está hospedado e rodando no Render, executando as regras de negócio implementadas, com os seguintes benefícios:
 
 - **CI/CD Automatizado:** O Render está integrado diretamente ao GitHub. A cada novo `push` na branch `main`, ele reconstrói a aplicação, instala as dependências (`requirements.txt`) e atualiza a API automaticamente, sem deploys manuais.
 - **Variáveis de Ambiente Seguras:** Credenciais sensíveis (como as chaves do Supabase e o `SECRET_KEY`) não ficam expostas no código. Elas são configuradas de forma segura no painel do Render.
