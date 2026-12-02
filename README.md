@@ -199,7 +199,7 @@ A arquitetura do projeto foi pensada para a nuvem, priorizando baixo custo e seg
 
 O front-end (site) está hospedado no Netlify, uma das plataformas mais modernas do mercado para aplicações web. A escolha do Netlify traz benefícios essenciais para o projeto:
 
-*   **Hospedagem Estática em Nuvem (PaaS):** O Netlify atua como uma plataforma gerenciada de hospedagem para aplicações front-end, eliminando a necessidade de configurar e gerenciar servidores web tradicionais.
+*   **Hospedagem Estática em Nuvem:** O Netlify atua como uma plataforma gerenciada de hospedagem para aplicações front-end, eliminando a necessidade de configurar e gerenciar servidores web tradicionais.
 *   **CDN Global:** Os arquivos do site são distribuídos em servidores (Edge Network) espalhados pelo mundo. Isso significa que, independentemente de onde o usuário esteja, o site carregará de forma extremamente rápida, a partir do servidor mais próximo.
 *   **HTTPS Seguro:** A plataforma gerencia e renova automaticamente os certificados de segurança (SSL), garantindo que o site seja sempre acessado via conexão criptografada (https://).
 *   **Acesse a aplicação online:** [https://ecofuturoesuda.netlify.app](https://ecofuturoesuda.netlify.app)
