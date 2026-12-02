@@ -193,7 +193,7 @@ Novos usuários podem ser criados pela tela de cadastro ou pelo painel administr
 
 ## 🌐 Deploy e Nuvem
 
-A arquitetura do projeto foi pensada para a nuvem, priorizando baixo custo e segurança.
+A arquitetura do projeto foi pensada para a nuvem, utilizando os planos gratuitos dos serviços, sem custos de infraestrutura e com foco em segurança.
 
 ### 🚀 Netlify (PaaS - Hospedagem do Front-end)
 
