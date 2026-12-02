@@ -267,7 +267,7 @@ O projeto utiliza o **Supabase** como infraestrutura de banco de dados e autenti
 
 - **Autenticação:** Supabase Auth (email/senha, confirmação de email desativada)
 - **Banco:** PostgreSQL com tabelas: `usuario`, `parceiro`, `beneficio`, `atividade`, `emissao_co2`, `conversao_moedas`, `moeda`, `resgate`, `voucher`, `notificacao`, `transferencia`, `credito_parceiro`
-- **RLS:** Ativo no Supabase; a tabela usuário possui 1 RLS policy.
+- **RLS:** Ativo no Supabase; a tabela `usuario` possui 1 RLS policy.
 - **Trigger:** `on_resgate_insert` cria voucher + movimentação SAIDA na tabela `moeda`
 
 **Conexão Atual:** O Front-end (site) conecta-se diretamente ao banco via `supabase-config.js` usando a anon key do projeto. A API em Python (Back-end) também possui sua própria integração segura com este mesmo banco de dados.
