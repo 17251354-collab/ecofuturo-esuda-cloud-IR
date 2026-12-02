@@ -217,7 +217,7 @@ O back-end (API em Python/FastAPI) está hospedado e rodando no Render, executan
 - **Documentação Pública (Swagger UI):** A API expõe automaticamente a documentação OpenAPI, permitindo que qualquer aplicação cliente teste as rotas publicamente.
 - 🔗 **API Publicada:** https://ecofuturo-esuda-cloud-ir.onrender.com
 - 📄 **Documentação Swagger:** https://ecofuturo-esuda-cloud-ir.onrender.com/docs
-- **Plano Gratuito (Suspensão por Inatividade):** Para otimizar custos, o Render suspende a API após 15 minutos de inatividade. A primeira requisição após esse período pode demorar cerca de 50 segundos para reativar o servidor (Cold Start), mas depois opera normalmente.
+- **Suspensão por Inatividade:**  Como limitação do plano gratuito, o Render suspende a API após 15 minutos de inatividade. A primeira requisição após esse período pode demorar cerca de 50 segundos para reativar o servidor (Cold Start), mas depois opera normalmente.
 ---
 
 ## Como Executar (Local)
